@@ -1,0 +1,13 @@
+[Home](https://github.com/gustaveroussy/rna-count-kallisto/wiki)
+* [Installation](https://github.com/gustaveroussy/rna-count-kallisto/Installation)
+  * [Conda](https://github.com/gustaveroussy/rna-count-kallisto/Installation#1-install-conda)
+  * [Snakemake](https://github.com/gustaveroussy/rna-count-kallisto/Installation#2-install-snakemake-pre-requisites-within-conda)
+  * [Workflow](https://github.com/gustaveroussy/rna-count-kallisto/Installation#3-clone-this-workflow)
+* [Configuration](https://github.com/gustaveroussy/rna-count-kallisto/wiki/Configuration
+  * [Config](https://github.com/gustaveroussy/rna-count-kallisto/wiki/Configuration)
+    * [ref](https://github.com/gustaveroussy/rna-count-kallisto/wiki/Configuration#ref)
+    * [params](https://github.com/gustaveroussy/rna-count-kallisto/wiki/Configuration#params)
+    * [workflow](https://github.com/gustaveroussy/rna-count-kallisto/wiki/Configuration#workflow)
+    * [general](https://github.com/gustaveroussy/rna-count-kallisto/wiki/Configuration#General)
+  * [Desgin](https://github.com/gustaveroussy/rna-count-kallisto/wiki/Configuration)
+* [Pipeline defails](https://github.com/gustaveroussy/rna-count-kallisto/wiki/Pipeline-details)
