@@ -10,4 +10,8 @@
     * [workflow](https://github.com/gustaveroussy/rna-count-kallisto/wiki/Configuration#workflow)
     * [general](https://github.com/gustaveroussy/rna-count-kallisto/wiki/Configuration#General)
   * [Desgin](https://github.com/gustaveroussy/rna-count-kallisto/wiki/Configuration#2-the-design-file-tsv)
+* [Usage](https://github.com/gustaveroussy/rna-count-kallisto/wiki/Usage)
+  * [Local](https://github.com/gustaveroussy/rna-count-kallisto/wiki/Usage#local-usage)
+  * [Torque](https://github.com/gustaveroussy/rna-count-kallisto/wiki/Usage#pbs-torque)
+  * [Slurm](https://github.com/gustaveroussy/rna-count-kallisto/wiki/Usage#slurm)
 * [Pipeline defails](https://github.com/gustaveroussy/rna-count-kallisto/wiki/Pipeline-details)
