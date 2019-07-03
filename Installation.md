@@ -27,13 +27,7 @@ Here we go:
 
 ```{sh}
 # Build virtual environment for Snakemake workflows
-conda create -n SnakemakeWorkflows -c conda-forge datrie==0.7.1 python==3.7.3 pytest==4.5.0 git==2.21.0 drmaa==0.7.9
-
-# Activate this environment
-conda activate SnakemakeWorkflows
-
-# Install Snakemake with the newly installed python
-python3.7 -m pip install snakemake --user
+conda env create -f /path/to/rna-count-kallisto/envs/workflow.yaml
 ```
 
 Every single time you will use this pipeline, you have to activate that conda environment. The activation command will not be repeated everywhere in this wiki, so please, don't forget it!
