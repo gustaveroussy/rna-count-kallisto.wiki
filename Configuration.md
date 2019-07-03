@@ -22,8 +22,7 @@ These paths can be either relative or absolute.
 
 ### params
 
-This section contains additional command line arguments. One for all, **do not try to modify threading options** here. Do not try to modify  neither logging, nor temporary directories. These options are al
-ready handled.
+This section contains additional command line arguments. One for all, **do not try to modify threading options** here. Do not try to modify  neither logging, nor temporary directories. These options are already handled.
 
 We have the following values:
 
