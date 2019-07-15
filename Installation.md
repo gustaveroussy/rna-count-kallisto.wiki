@@ -48,4 +48,4 @@ Here we go:
 git clone https://github.com/gustaveroussy/rna-count-kallisto.git
 ```
 
-Everything is installed. Please, see the next page about [configurations](https://github.com/tdayris/rna-splicing-star-leafcutter/wiki/Configuration) before running. You can also see our [test] page if you want to test the [rna-splicing-star-leafcutter](https://github.com/tdayris/rna-splicing-star-leafcutter) pipeline.
+Everything is installed. Please, see the next page about [configurations](https://github.com/tdayris/rna-splicing-star-leafcutter/wiki/Configuration) before running. You can also see our [test](https://github.com/gustaveroussy/rna-count-kallisto/wiki/Tests) page if you want to test the [rna-splicing-star-leafcutter](https://github.com/tdayris/rna-splicing-star-leafcutter) pipeline.

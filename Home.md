@@ -1,4 +1,4 @@
-Welcome to the rna-count-kallisto wiki!
+Welcome to the [rna-count-kallisto](https://github.com/gustaveroussy/rna-count-kallisto) wiki!
 
 Please find here the whole documentation and additional information relative to this pipeline. This wiki will be updated a each new release.
 

@@ -15,3 +15,4 @@
   * [Torque](https://github.com/gustaveroussy/rna-count-kallisto/wiki/Usage#pbs-torque)
   * [Slurm](https://github.com/gustaveroussy/rna-count-kallisto/wiki/Usage#slurm)
 * [Pipeline defails](https://github.com/gustaveroussy/rna-count-kallisto/wiki/Pipeline-details)
+* [Testing](https://github.com/gustaveroussy/rna-count-kallisto/wiki/Tests)
