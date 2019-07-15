@@ -1,4 +1,4 @@
-[rna-count-kallisto](https://github.com/gustaveroussy/rna-count-kallisto) is a [Snakemake Workflow](https://github.com/snakemake-workflows), it relies on the very same pre-requisites as [Snakemake](https://snakemake.readthedocs.io/) itself. Thus, it uses [pytest](https://docs.pytest.org/en/latest/) for its continuous testing. In addition, [Conda](https://anaconda.org/) is used to power all tools installations and virtual environment management.
+[rna-count-kallisto](https://github.com/gustaveroussy/rna-count-kallisto) is a [Snakemake Workflow](https://github.com/snakemake-workflows), it relies on the very same pre-requisites as [Snakemake](https://snakemake.readthedocs.io/) itself. In addition, [Conda](https://anaconda.org/) is used to power all tools installations and virtual environment management.
 
 ## 1. Install conda
 
@@ -19,7 +19,7 @@ bash ~/Downloads/Anaconda3-2019.03-Linux-x86_64.sh
 
 ## 2. Install Snakemake pre-requisites within Conda
 
-We are going to use Python 3.7. No other options. Forget about python 2.7, it will be dropped out of support before 2020'. In [rna-count-kallisto](https://github.com/gustaveroussy/rna-count-kallisto), we use [formatted strings](https://docs.python.org/3/library/stdtypes.html#printf-style-string-formatting) available at python 3.6. It is not excluded that further development will include python 3.7 exclusive behaviours. Go for latest python !
+We are going to use Python 3.7. No other options. Forget about python 2.7, it will be dropped out of support before 2020'. In [rna-count-kallisto](https://github.com/gustaveroussy/rna-count-kallisto), we use [formatted strings](https://docs.python.org/3/library/stdtypes.html#printf-style-string-formatting) available at python 3.6. It is not excluded that further development will include python 3.7 exclusive behaviors. Go for latest python !
 
 However, old packages are still not available within [python package installer](https://pypi.org/). Especially, `datrie` fails to install within Python 3.7 pip module. So we need to install it first, then install Snakemake. That's also why there is not Conda environment for Snakemake with Python 3.7.
 
@@ -27,13 +27,7 @@ Here we go:
 
 ```{sh}
 # Build virtual environment for Snakemake workflows
-conda create -n SnakemakeWorkflows -c conda-forge datrie==0.7.1 python==3.7.3 pytest==4.5.0 git==2.21.0 drmaa==0.7.9
-
-# Activate this environment
-conda activate SnakemakeWorkflows
-
-# Install Snakemake with the newly installed python
-python3.7 -m pip install snakemake --user
+conda env create -f /path/to/rna-count-kallisto/envs/workflow.yaml
 ```
 
 Every single time you will use this pipeline, you have to activate that conda environment. The activation command will not be repeated everywhere in this wiki, so please, don't forget it!
